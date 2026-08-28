@@ -1,0 +1,144 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+}
+
+.right-side button {
+    background-color: #ED1C24;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 15px;
+}
+
+.onboarding-page {
+    background: url(media/hero-704-2cdb34bc2b7526b7ca4eb8e08fa6e65f5341951f142f2b5263d7031e1f7360ae.webp);
+    background-position: center;
+    background-size: cover;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.first-text p {
+    color: white;
+    font-size: 40px;
+   font-weight: 900;
+   margin-top: 150px;
+}
+
+.second-text p {
+    color: white;
+    margin-top: 10px;
+    font-size: 25px;
+    font-family: sans-serif;
+    font-weight: lighter;
+    margin-bottom: 20px;
+
+}
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 10px;
+    
+}
+
+.btn button {
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.btn :nth-child(1) {
+    background-color: white;
+    border: 2px solid red;
+    color: red;
+}
+
+.weather-text {
+       padding: 15px;
+       text-align: center;
+       margin-top: 40px;
+       font-size: 25px;
+       font-weight: 100;
+       font-family: sans-serif;
+}
+
+.third-section {
+    padding: 15px;
+}
+
+.first-image {
+    padding: 15px;
+    background-color: #F1F5F9;
+    padding-right: 0px !important;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+   justify-content: space-between;
+}
+.first-image img{
+    width: 100%;
+}
+
+
+
+@media (max-width:768px) {
+    nav {
+        display: none;
+    }
+}
+
+@media (min-width:1024px) {
+  
+    .right-side img {
+        display: none;
+    }
+
+
+}
+
+@media (min-width:768px) {
+    .btn {
+        flex-direction: row;
+    }
+
+    .first-image {
+        flex-direction: row-reverse;
+        align-items: center;
+      
+     max-width: 80%;
+       margin: 0 auto;
+    }
+
+    .first-image img {
+       width: 40%;
+    }
+}
+
+
+
